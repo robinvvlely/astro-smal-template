@@ -1,0 +1,78 @@
+{
+  "business": {
+    "name": "Bedrijfsnaam",
+    "tagline": "Jouw krachtige ondertitel hier",
+    "description": "Een korte omschrijving van wat je doet en voor wie.",
+    "email": "info@bedrijf.nl",
+    "phone": "+31 6 12345678",
+    "location": "Amsterdam, Nederland"
+  },
+  "colors": {
+    "primary": "#0f172a",
+    "accent": "#6366f1",
+    "accent_hover": "#4f46e5",
+    "text": "#f8fafc",
+    "text_muted": "#94a3b8",
+    "surface": "#1e293b",
+    "border": "#334155"
+  },
+  "home": {
+    "hero_title": "Wij maken het verschil voor jouw bedrijf",
+    "hero_subtitle": "Professioneel, betrouwbaar en resultaatgericht. Ontdek wat we voor je kunnen betekenen.",
+    "hero_cta_primary": "Bekijk onze diensten",
+    "hero_cta_secondary": "Neem contact op",
+    "intro_title": "Waarom kiezen voor ons?",
+    "intro_text": "Met jaren ervaring en een passie voor kwaliteit leveren wij resultaten die er toe doen. We werken nauw samen met onze klanten om de beste oplossing te vinden.",
+    "stats": [
+      { "number": "150+", "label": "Tevreden klanten" },
+      { "number": "8 jaar", "label": "Ervaring" },
+      { "number": "98%", "label": "Klanttevredenheid" }
+    ]
+  },
+  "services": {
+    "title": "Onze diensten",
+    "subtitle": "Wat we voor je kunnen doen",
+    "items": [
+      {
+        "title": "Dienst één",
+        "description": "Een heldere omschrijving van deze dienst en de waarde die het biedt aan jouw klanten.",
+        "icon": "⚡"
+      },
+      {
+        "title": "Dienst twee",
+        "description": "Een heldere omschrijving van deze dienst en de waarde die het biedt aan jouw klanten.",
+        "icon": "🎯"
+      },
+      {
+        "title": "Dienst drie",
+        "description": "Een heldere omschrijving van deze dienst en de waarde die het biedt aan jouw klanten.",
+        "icon": "💡"
+      }
+    ],
+    "cta_title": "Klaar om te starten?",
+    "cta_text": "Neem vandaag nog contact op voor een vrijblijvend gesprek.",
+    "cta_button": "Neem contact op"
+  },
+  "about": {
+    "title": "Over ons",
+    "subtitle": "Wie we zijn en wat ons drijft",
+    "story_title": "Ons verhaal",
+    "story_text": "Vertel hier het verhaal van het bedrijf. Wanneer ben je begonnen, wat is de aanleiding geweest, en waar sta je nu? Dit is de plek waar klanten je leren kennen.",
+    "mission_title": "Onze missie",
+    "mission_text": "Beschrijf hier de missie van het bedrijf. Wat wil je bereiken en waarom doe je wat je doet?",
+    "values": [
+      { "title": "Kwaliteit", "description": "We leveren altijd ons beste werk." },
+      { "title": "Eerlijkheid", "description": "Transparantie in alles wat we doen." },
+      { "title": "Resultaat", "description": "Jouw succes is ons succes." }
+    ]
+  },
+  "contact": {
+    "title": "Neem contact op",
+    "subtitle": "We horen graag van je"
+  },
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "Diensten", "href": "/services" },
+    { "label": "Over ons", "href": "/about" }
+  ]
+}
